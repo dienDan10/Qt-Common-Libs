@@ -30,3 +30,39 @@ target_link_libraries(tst_server
         Qt6::Test
 )
 add_test(NAME tst_server COMMAND tst_server)
+
+qt_add_executable(tst_dbconfig tst_dbconfig.cpp)
+target_link_libraries(tst_dbconfig PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_dbconfig COMMAND tst_dbconfig)
+
+qt_add_executable(tst_connectionlease tst_connectionlease.cpp)
+target_link_libraries(tst_connectionlease PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_connectionlease COMMAND tst_connectionlease)
+
+qt_add_executable(tst_threadlocalprovider tst_threadlocalprovider.cpp)
+target_link_libraries(tst_threadlocalprovider PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_threadlocalprovider COMMAND tst_threadlocalprovider)
+
+qt_add_executable(tst_sqlresult tst_sqlresult.cpp)
+target_link_libraries(tst_sqlresult PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_sqlresult COMMAND tst_sqlresult)
+
+qt_add_executable(tst_sqlrow tst_sqlrow.cpp)
+target_link_libraries(tst_sqlrow PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_sqlrow COMMAND tst_sqlrow)
+
+qt_add_executable(tst_sqlquery tst_sqlquery.cpp)
+target_link_libraries(tst_sqlquery PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_sqlquery COMMAND tst_sqlquery)
+
+qt_add_executable(tst_transaction tst_transaction.cpp)
+target_link_libraries(tst_transaction PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_transaction COMMAND tst_transaction)
+
+qt_add_executable(tst_database tst_database.cpp)
+target_link_libraries(tst_database PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_database COMMAND tst_database)
+
+qt_add_executable(tst_dbconcurrency tst_dbconcurrency.cpp)
+target_link_libraries(tst_dbconcurrency PRIVATE QtCommon::DbAccess Qt6::Test)
+add_test(NAME tst_dbconcurrency COMMAND tst_dbconcurrency)
